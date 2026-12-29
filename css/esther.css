@@ -1,0 +1,35 @@
+/* Layout "Your Deliverables" + book covers */
+.hero__title { font-size: clamp(30px, 6.5vw, 46px); line-height: 1.05; }
+.hero__rule { display: flex; align-items: center; gap: 10px; margin: 10px 0; color: var(--blue); }
+.hero__rule::before, .hero__rule::after { content: ""; height: 1.5px; flex: 1; max-width: 90px; background: linear-gradient(90deg, transparent, var(--blue)); }
+.hero__rule::after { background: linear-gradient(270deg, transparent, var(--blue)); }
+.hero__rule .icon { width: 18px; height: 18px; }
+.hero__by { color: var(--gold-text); font-weight: 600; margin-top: 6px; }
+
+.deliv-head { display: flex; align-items: center; gap: 12px; margin: 22px 0 12px; }
+.deliv-head > .icon, .deliv-head > span > .icon { width: 40px; height: 40px; color: var(--blue); }
+.deliv-head h2 { margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: clamp(22px, 5vw, 30px); }
+.deliv-head p { margin: 2px 0 0; color: var(--text-2); font-size: 14px; }
+
+.deliv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 460px) { .deliv-grid { grid-template-columns: 1fr; } }
+.deliv { display: flex; align-items: center; gap: 12px; padding: 12px; text-decoration: none; color: var(--text); }
+.deliv__body { flex: 1; min-width: 0; }
+.deliv__title { display: block; font-weight: 700; font-size: 15px; line-height: 1.25; }
+.deliv__sub { display: block; margin-top: 3px; font-size: 12.5px; color: var(--gold-text); font-weight: 600; }
+.deliv__go { width: 34px; height: 34px; flex: none; border-radius: 50%; background: linear-gradient(180deg, #D6AD55, #A87A1F); color: #fff; display: grid; place-items: center; }
+.deliv__go .icon { width: 18px; height: 18px; }
+
+.cover { flex: none; width: 58px; height: 78px; border-radius: 3px 7px 7px 3px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 4px; gap: 3px;
+  color: #F6DE9A; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 9.5px; line-height: 1.1; text-transform: uppercase; box-shadow: -3px 4px 10px -3px rgba(60, 40, 10, .5), inset 3px 0 0 rgba(0,0,0,.25); }
+.cover .icon { width: 22px; height: 22px; color: #F0C75E; }
+.cover--brown { background: radial-gradient(circle at 50% 60%, #8a5a14, #3a2108 70%); }
+.cover--violet { background: radial-gradient(circle at 50% 60%, #6a3aa0, #26104a 75%); }
+.cover--plum { background: radial-gradient(circle at 50% 60%, #7a3f8a, #2b1038 75%); }
+.cover--bronze { background: radial-gradient(circle at 50% 60%, #9a6a1a, #3d2508 75%); }
+
+.audio-box { width: 100%; margin-top: 12px; }
+.lesson-link { display: block; text-decoration: none; color: inherit; }
+
+.cover-img { flex: none; width: 74px; height: auto; border-radius: 6px; filter: drop-shadow(0 6px 8px rgba(60,40,10,.35)); }
+.hero__media img { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28%); mask-image: linear-gradient(90deg, transparent 0, #000 28%); object-fit: cover; object-position: 50% 20%; width: 100%; height: 100%; }
