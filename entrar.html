@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#FFFDF9"><meta name="robots" content="noindex">
+<title>Il Segreto di Ester</title><link rel="icon" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}body{min-height:100dvh;font:400 17px/1.5 Inter,system-ui,sans-serif;color:#33271a;background:#FFFDF9 url(assets/img/welcome-bible.jpg) center bottom/cover no-repeat;display:flex;justify-content:center}
+main{width:100%;max-width:480px;min-height:100dvh;padding:calc(56px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;background:linear-gradient(#FFFDF9 38%,#fffdf900 68%)}
+.b{text-align:center}.b img{width:84px;height:60px}h1{font:700 32px/1.15 Fraunces,Georgia,serif;margin:14px 0 10px;text-wrap:balance}.b p{color:#6a5a47;text-wrap:balance}
+form{margin-top:auto;background:#fff;border:1px solid #eee3cf;border-radius:22px;padding:20px;box-shadow:0 14px 40px #5a3d1229}label{display:block;font-weight:600;margin-bottom:8px}
+input{width:100%;min-height:54px;font:inherit;padding:12px 16px;border:1.5px solid #cdbb99;border-radius:14px;background:#fff;color:inherit}input:focus{outline:3px solid #d9b24b66;border-color:#a97a17}
+button{width:100%;min-height:56px;margin-top:14px;border:0;border-radius:28px;font:600 17px Inter,system-ui,sans-serif;color:#33271a;background:linear-gradient(#edca6c,#dcae3c);cursor:pointer}button:focus-visible{outline:3px solid #7a5709;outline-offset:2px}
+.e{color:#a03328;font-size:15.500px;margin-top:10px}.e:empty{display:none}small{display:block;color:#6a5a47;font-size:14px;margin-top:12px;text-align:center}</style></head>
+<body><main><div class="b"><img src="assets/img/logo-bible.svg" alt=""><h1>Il Segreto di Ester</h1><p>Entra con l’email che hai usato per l’acquisto.</p></div>
+<form novalidate><label for="email">La tua email</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" required placeholder="nome@esempio.it"><p class="e" role="alert"></p><button>Entra</button><small>Resterai collegata su questo telefono.</small></form></main><script>
+const f=document.querySelector('form'),m=f.querySelector('.e');
+f.addEventListener('submit',(ev)=>{ev.preventDefault();const v=f.email.value.replace(/\s+/g,'').toLowerCase();if(!/^[^@]+@[^@]+\.[^@.]{2,}$/.test(v)){m.textContent='Controlla l’indirizzo email e riprova.';f.email.focus();return}
+try{localStorage.setItem('segreto-email',v)}catch(x){}location.replace('./')});
+</script></body></html>
